@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Task data (only templates are tracked)
+tasks/T*/
+!tasks/_template/
+
+# Archive
+archive/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+
+# Logs
+*.log

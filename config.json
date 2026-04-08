@@ -1,0 +1,38 @@
+{
+  "workflow": {
+    "version": "1.0.0",
+    "name": "AI Workflow Engine",
+    "language": "zh-TW"
+  },
+  "tasks": {
+    "maxConcurrent": 10,
+    "idPrefix": "T",
+    "autoArchive": true,
+    "templateDir": "tasks/_template"
+  },
+  "techStack": {
+    "primary": "node-typescript",
+    "secondary": "go",
+    "packageManager": "pnpm",
+    "testRunner": {
+      "typescript": "vitest",
+      "go": "go test"
+    }
+  },
+  "ai": {
+    "autonomyLevel": "high",
+    "decisionPolicy": "decide-and-log",
+    "maxQuestionsPerRound": 5,
+    "intakeRequired": true
+  },
+  "dashboard": {
+    "port": 3099,
+    "autoRefreshSeconds": 30
+  },
+  "paths": {
+    "tasks": "tasks",
+    "archive": "archive",
+    "scripts": "scripts",
+    "prompts": ".github/prompts"
+  }
+}
